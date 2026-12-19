@@ -1,6 +1,6 @@
 # Hola, soy Ignacio 👋
 
-Técnico en Programación (UTN FRGP), con todas las materias aprobadas y el trabajo final integrador en curso. Busco mi **primera oportunidad como desarrollador junior**, remota o híbrida.
+Futuro Técnico en Programación (UTN FRGP), con todas las materias aprobadas y el trabajo final integrador en curso. Busco mi **primera oportunidad como desarrollador junior**, remota o híbrida.
 
 ## 🧰 Con qué trabajo
 
