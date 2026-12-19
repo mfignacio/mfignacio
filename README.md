@@ -19,4 +19,4 @@ Estoy armando una API en ASP.NET Core con clientes para celular y PC.
 
 ## 📫 Contacto
 
-- LinkedIn: [linkedin.com/in/ignacio-m-544216292](https://www.linkedin.com/in/ignacio-m-544216292)
+- LinkedIn: [linkedin.com/in/ignacio-mf](https://www.linkedin.com/in/ignacio-mf)
